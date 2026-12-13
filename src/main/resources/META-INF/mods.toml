@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="clasninja"
+version="0.1.0"
+displayName="Clãs Ninja"
+description="Clãs ninja originais, técnicas e o olho Zaringa."
